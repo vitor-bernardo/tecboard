@@ -1,4 +1,4 @@
-# Tecboard 🎯
+# Tecboard
  
 Projeto desenvolvido acompanhando o curso **React 19: JSX, Componentes, Form Action e useState** da [Alura](https://www.alura.com.br/).
  
@@ -61,7 +61,3 @@ src/
 ├── App.css
 └── main.jsx
 ```
- 
-## Curso
- 
-[React 19: JSX, Componentes, Form Action e useState — Alura](https://www.alura.com.br/)
